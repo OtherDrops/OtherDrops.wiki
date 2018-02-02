@@ -1,4 +1,4 @@
-Welcome to the OtherDrops wiki! The pages here have been copied over from BukkitDev to make the plugin easier to use and understand.
+Welcome to the OtherDrops wiki! The pages here have been copied and modified over from BukkitDev to make the plugin easier to use and understand.
 
 # Core Features
 * Drop anything!* (*from Bukkit - if it doesn't, let me know)
