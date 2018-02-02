@@ -52,9 +52,6 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
 * Unleash the zombie apocalypse by setting zombies to drop zombies when they die! (This can be world-specific.)
 * Make mobs that don't normally spawn naturally spawn.
 * Make mob spawning, drops, and events biome specific!
-
-***
-
 # Problems?
 If you have a problem please create a ticket (on [GitHub](https://github.com/CoolLord22/OtherDrops3.1/issues)) and include the error (if there was one). 
 Feel free to add me on Discord (CoolLord22#7306) I'm super active there and tend to respond better through it.
