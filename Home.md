@@ -1,7 +1,7 @@
 Welcome to the OtherDrops wiki! The pages here have been copied and modified over from BukkitDev to make the plugin easier to use and understand.
 
 # Core Features
-* Drop anything!* (*from Bukkit - if it doesn't, let me know)
+* Drop anything!*
 * Use triggers such as block break, combat, fishing & more
 * Conditions to fine-tune your drops such as tool, world, regions, weather, permissions & more
 * Add actions including damage, healing, messages, potion effects & more
@@ -55,3 +55,5 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
 # Problems?
 If you have a problem please create a ticket (on [GitHub](https://github.com/CoolLord22/OtherDrops3.1/issues)) and include the error (if there was one). 
 Feel free to add me on Discord (CoolLord22#7306) I'm super active there and tend to respond better through it.
+***
+_*from Bukkit - if it doesn't, let me know_
