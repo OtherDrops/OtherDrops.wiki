@@ -137,7 +137,7 @@ Some creatures also support data values. All creatures that support data values 
 * UNSADDLED (default)
 * SADDLED </p></details>
 <details><summary>Zombie Pigman</summary><p>
-
+* BABY
 * A zombie pigman's data value is an integer which determines how long it will remain angry (0 makes it neutral).</p></details>
 <details><summary>Sheep</summary><p>
 
@@ -168,9 +168,14 @@ Some creatures also support data values. All creatures that support data values 
 <details><summary>Zombie</summary><p>
 
 * BABY</p></details>
+<details><summary>Zombie Villager</summary><p>
+
+* BABY</p></details>
 <details><summary>Skeleton</summary><p>
 
 * WITHER</p></details></p></details>
+
+As a side note, when working with the Zombie, Zombie Pigman, Zombie Villager, and the Husk mobs, to specify Baby versions use ```<MOBNAME>@BABY``` For example, ```HUSK@BABY```
 
 ***
 
