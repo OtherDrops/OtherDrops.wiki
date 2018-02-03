@@ -167,9 +167,10 @@ Some creatures also support data values. All creatures that support data values 
 * You can combine BABY with any other type using the syntax: VILLAGER@BUTCHER!BABY </p></details>
 <details><summary>Zombie</summary><p>
 
-* VILLAGER
-* BABY
-* You must combine VILLAGER and BABY in order to spawn a BABY zombie. Example: ZOMBIE@VILLAGER!BABY</p></details>
+* BABY</p></details>
+<details><summary>Zombie Villager</summary><p>
+
+* BABY</p></details>
 <details><summary>Skeleton</summary><p>
 
 * WITHER</p></details></p></details>
@@ -213,7 +214,6 @@ Note that you can specify something to occur only to a mob with a specific name,
 <details><summary><b>Multiple Parameters</b></summary>
 <p>
 
-To specify multiple parameters on the same creature, you have to separate each type of parameter with a single exclamation mark, `!` For example, `ZOMBIE@VILLAGER!BABY!20h` refers to a baby zombie villager with a maximum health of 20 points.
-
+To specify multiple parameters on the same creature, you have to separate each type of parameter with a single exclamation mark, `!`
 To specify both data and names, the format is: `<MobName>@<Data1>!<Data2>!<Etc><Name>`
 </p></details>
