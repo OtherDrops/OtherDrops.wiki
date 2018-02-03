@@ -168,9 +168,6 @@ Some creatures also support data values. All creatures that support data values 
 <details><summary>Zombie</summary><p>
 
 * BABY</p></details>
-<details><summary>Zombie Villager</summary><p>
-
-* BABY</p></details>
 <details><summary>Skeleton</summary><p>
 
 * WITHER</p></details></p></details>
