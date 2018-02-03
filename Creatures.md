@@ -173,9 +173,10 @@ Some creatures also support data values. All creatures that support data values 
 * BABY</p></details>
 <details><summary>Skeleton</summary><p>
 
-* WITHER</p></details></p></details>
+* WITHER</p></details>
 
 As a side note, when working with the Zombie, Zombie Pigman, Zombie Villager, and the Husk mobs, to specify Baby versions use ```<MOBNAME>@BABY``` For example, ```HUSK@BABY```
+</p></details>
 
 ***
 
