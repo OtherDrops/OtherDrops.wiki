@@ -141,7 +141,7 @@ Some creatures also support data values. All creatures that support data values 
 * A zombie pigman's data value is an integer which determines how long it will remain angry (0 makes it neutral).</p></details>
 <details><summary>Sheep</summary><p>
 
-* UNSHEARED (default)
+* UNSHEARED
 * SHEARED
 * BABY
 * ADULT
