@@ -146,7 +146,8 @@ Some creatures also support data values. All creatures that support data values 
 * BABY
 * ADULT
 * Use SHEEP@!COLOR to specify the color of the sheep. Possible colors are: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, SILVER, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK. 
-* To include all of these flags, you can use something like this: ```SHEEP@!BLUE!SHEARED!ADULT``` to specify an adult sheep, that has been dyed blue, and has no wool on it. If you specify a BABY sheep, but set it as SHEARED, the plugin will ignore your request since baby sheep cannot be sheared, and will only detect unsheared sheep. </p></details>
+* Sheep data is a bit different from most mobs. To specify **any** data, you must use the `!` ```SHEEP@SHEARED``` won't work because it needs to be ```SHEEP@!SHEARED``` 
+* To specify all three flags, you can use something like this: ```SHEEP@!BLUE!SHEARED!ADULT``` to specify an adult sheep, that has been dyed blue, and has no wool on it. If you specify a BABY sheep, but set it as SHEARED, the plugin will ignore your request since baby sheep cannot be sheared. </p></details>
 <details><summary>Slime/Magma Cube</summary><p>
 
 * TINY (size: 1)
