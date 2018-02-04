@@ -143,7 +143,10 @@ Some creatures also support data values. All creatures that support data values 
 
 * UNSHEARED (default)
 * SHEARED
-* Sheep also support color values. You can use SHEEP@COLOR to specify the color of the sheep. Possible colors are: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, SILVER, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK. Unfortunately, you can not specify whether it is sheared/not sheared along with a color.</p></details>
+* BABY
+* ADULT
+* Use SHEEP@!COLOR to specify the color of the sheep. Possible colors are: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, SILVER, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK. 
+* To include all of these flags, you can use something like this: ```SHEEP@!BLUE!SHEARED!ADULT``` to specify an adult sheep, that has been dyed blue, and has no wool on it.</p></details>
 <details><summary>Slime/Magma Cube</summary><p>
 
 * TINY (size: 1)
