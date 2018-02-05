@@ -5,6 +5,8 @@ This page contains a list of all creatures which can be referenced by name in Ot
 
 Note that all creature names (including group synonyms) optionally accept a space in place of an underscore. Creature names can also be prefaced with "CREATURE_", which _could_ come in handy if a future block/item name ever overlapped with a creature name.
 
+The plugin generally functions extremely well. However, in some cases, incorrectly interprets the separator. If you are having any issues with OtherDrops detecting a mob, please try swapping the separator. If you are using `!` attempt `!!` and if you are using `!!` attempt `!`
+
 To reduce the overall length of this Wiki page, it has been sectioned off into spoilers. You can easily open the container which you need, and view the contents.
 
 <details>
@@ -135,7 +137,7 @@ Some creatures also support data values. All creatures that support data values 
       * BABY
       * TAMED
       * UNTAMED
-   * The format for a horse is ```HORSE@!!<color>!!<style>!!<data>``` For example: ```HORSE@!!COLOR_WHITE!!STYLE_BLACK_DOTS!!ADULT!!TAMED``` Selects any tamed, adult Horse which is white with black dots. Please realize that if you want to specify a color you must use `!!COLOR_<color>` and if you want to specify a style you must use `!!STYLE_<style>` This is because there is both a `WHITE` color, and a `WHITE` style. Do take note that they require `!!` in place of `!` as well.</p></details>
+   * The format for a horse is ```HORSE@!<color>!<style>!<data>``` For example: ```HORSE@!COLOR_WHITE!STYLE_BLACK_DOTS!ADULT!TAMED``` Selects any tamed, adult Horse which is white with black dots. Please realize that if you want to specify a color you must use `!COLOR_<color>` and if you want to specify a style you must use `!STYLE_<style>` This is because there is both a `WHITE` color, and a `WHITE` style.</p></details>
 <details><summary>Pig</summary><p>
 
 * UNSADDLED (default)
@@ -185,7 +187,7 @@ Some creatures also support data values. All creatures that support data values 
 * ADULT
 * TAMED
 * UNTAMED
-* These 4 mobs utilize the same data. Please note that just like the regular Horse, these mobs require `!!` in place of `!` as well. To specify a tamed, adult Skeleton Horse, use `SKELETON_HORSE@!!TAMED!!ADULT`
+* These 4 mobs utilize the same data. To specify a tamed, adult Skeleton Horse, use `SKELETON_HORSE@!TAMED!ADULT`
 
 </p></details>
 
