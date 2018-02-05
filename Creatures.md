@@ -135,8 +135,7 @@ Some creatures also support data values. All creatures that support data values 
       * BABY
       * TAMED
       * UNTAMED
-   * The format for a horse is ```HORSE@!!<color>!!<style>!!<data>``` For example: ```HORSE@!!COLOR_WHITE!!STYLE_BLACK_DOTS!!ADULT!!TAMED``` Selects any Horse which is white with black spots. Do note that you **MUST**
- use `!!` in place of `!` Also please realize that if you want to specify a color you must use `!!COLOR_<color>` and if you want to specify a style you must use `!!STYLE_<style>` This is because there is both a `WHITE` color, and a `WHITE` style. </p></details>
+   * The format for a horse is ```HORSE@!!<color>!!<style>!!<data>``` For example: ```HORSE@!!COLOR_WHITE!!STYLE_BLACK_DOTS!!ADULT!!TAMED``` Selects any tamed, adult Horse which is white with black dots. Please realize that if you want to specify a color you must use `!!COLOR_<color>` and if you want to specify a style you must use `!!STYLE_<style>` This is because there is both a `WHITE` color, and a `WHITE` style. Do take note that they require `!!` in place of `!` as well.</p></details>
 <details><summary>Pig</summary><p>
 
 * UNSADDLED (default)
@@ -190,6 +189,7 @@ Some creatures also support data values. All creatures that support data values 
 
 </p></details>
 
+* Because I attempted to fix various data for newer mobs, the plugin will sometimes incorrectly interpret the separator ( `!` vs `!!` ) for some mobs. For example, one mob may require `!!` to work, whereas another requires just `!` This bug **cannot** be patched. If you are having any issues with detecting the mob, please try swapping the separator. If you are using `!` attempt `!!` and vice versa.
 </p></details>
 
 ***
