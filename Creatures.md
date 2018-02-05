@@ -108,6 +108,9 @@ Some creatures also support data values. All creatures that support data values 
 
    * An Enderman's data value refers to the block type it's carrying (i.e. `ENDERMAN@DIRT`). 
    * A dying Enderman can be forced to drop the block it's carrying by adding the parameter `drop: CONTENTS`</p></details>
+<details><summary>Husk</summary><p>
+
+* BABY</p></details>
 <details>
 <summary>Horse </summary><p>
 
@@ -136,9 +139,6 @@ Some creatures also support data values. All creatures that support data values 
 
 * UNSADDLED (default)
 * SADDLED </p></details>
-<details><summary>Zombie Pigman</summary><p>
-* BABY
-* A zombie pigman's data value is an integer which determines how long it will remain angry (0 makes it neutral).</p></details>
 <details><summary>Sheep</summary><p>
 
 * UNSHEARED
@@ -155,6 +155,10 @@ Some creatures also support data values. All creatures that support data values 
 * LARGE (size: 4)
 * HUGE (size: 8; does not spawn naturally)
 * An integer (1-32) can also be specified instead.</p></details>
+<details><summary>Skeleton</summary><p>
+
+* WITHER</p></details>
+
 <details><summary>Wolf</summary><p>
 
 * Neutral (default)
@@ -172,12 +176,13 @@ Some creatures also support data values. All creatures that support data values 
 <details><summary>Zombie</summary><p>
 
 * BABY</p></details>
+<details><summary>Zombie Pigman</summary><p>
+
+* BABY
+* A zombie pigman's data value is an integer which determines how long it will remain angry (0 makes it neutral).</p></details>
 <details><summary>Zombie Villager</summary><p>
 
 * BABY</p></details>
-<details><summary>Skeleton</summary><p>
-
-* WITHER</p></details>
 
 As a side note, when working with the Zombie, Zombie Pigman, Zombie Villager, and the Husk mobs, to specify Baby versions use ```<MOBNAME>@BABY``` For example, ```HUSK@BABY```
 </p></details>
