@@ -97,6 +97,7 @@ Some creatures also support data values. All creatures that support data values 
 <p>
 
    * BABY
+   * ADULT
 </p>
 </details>
 <details>
@@ -108,7 +109,7 @@ Some creatures also support data values. All creatures that support data values 
 
    * An Enderman's data value refers to the block type it's carrying (i.e. `ENDERMAN@DIRT`). 
    * A dying Enderman can be forced to drop the block it's carrying by adding the parameter `drop: CONTENTS`</p></details>
-<details><summary>Husk</summary><p>
+<details><summary>Husk, Zombie, and Zombie Villager</summary><p>
 
 * BABY</p></details>
 <details>
@@ -173,16 +174,10 @@ Some creatures also support data values. All creatures that support data values 
 * BLACKSMITH
 * BABY
 * You can combine BABY with any other type using the syntax: VILLAGER@BUTCHER!BABY </p></details>
-<details><summary>Zombie</summary><p>
-
-* BABY</p></details>
 <details><summary>Zombie Pigman</summary><p>
 
 * BABY
 * A zombie pigman's data value is an integer which determines how long it will remain angry (0 makes it neutral).</p></details>
-<details><summary>Zombie Villager</summary><p>
-
-* BABY</p></details>
 <details><summary>Mule, Donkey, Skeleton Horse, and Zombie Horse</summary><p>
 
 * BABY
