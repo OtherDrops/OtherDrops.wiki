@@ -114,27 +114,27 @@ Some creatures also support data values. All creatures that support data values 
 <details>
 <summary>Horse </summary><p>
 
-   1. Variants:
-      * HORSE 
-      * DONKEY 
-      * MULE 
-      * UNDEAD_HORSE 
-      * SKELETON_HORSE 
-   2. Styles:
-      * NONE 
-      * BLACK_DOTS 
-      * WHITE_DOTS 
-      * WHITE 
-      * WHITEFIELD 
-   3. Colors:
-      * WHITE 
-      * CREAMY 
-      * CHESTNUT 
-      * BROWN
-      * BLACK 
-      * GRAY 
-      * DARK_BROWN 
-   * The format for a horse is ```HORSE@!!<color>!!<style>!!<variant>``` For example: ```HORSE@!!WHITE!!BLACK_DOTS!!HORSE``` Selects any Horse which is white with black spots.</p></details>
+   1. Styles:
+      * STYLE_NONE 
+      * STYLE_BLACK_DOTS 
+      * STYLE_WHITE_DOTS 
+      * STYLE_WHITE 
+      * STYLE_WHITEFIELD 
+   2. Colors:
+      * COLOR_WHITE 
+      * COLOR_CREAMY 
+      * COLOR_CHESTNUT 
+      * COLOR_BROWN
+      * COLOR_BLACK 
+      * COLOR_GRAY 
+      * COLOR_DARK_BROWN 
+   3. Data:
+      * ADULT
+      * BABY
+      * TAMED
+      * UNTAMED
+   * The format for a horse is ```HORSE@!!<color>!!<style>!!<data>``` For example: ```HORSE@!!COLOR_WHITE!!STYLE_BLACK_DOTS!!ADULT!!TAMED``` Selects any Horse which is white with black spots. Do note that you **MUST**
+ use `!!` in place of `!` Also please realize that because there is a `WHITE` style, and a `WHITE` color, you must specify what you are mandating. If you want to specify a color use `!!COLOR_<color>` and if you want to specify a style use `!!STYLE_<style>` </p></details>
 <details><summary>Pig</summary><p>
 
 * UNSADDLED (default)
@@ -183,8 +183,16 @@ Some creatures also support data values. All creatures that support data values 
 <details><summary>Zombie Villager</summary><p>
 
 * BABY</p></details>
+<details><summary>Mule, Donkey, Skeleton Horse, and Zombie Horse</summary><p>
 
-As a side note, when working with the Zombie, Zombie Pigman, Zombie Villager, and the Husk mobs, to specify Baby versions use ```<MOBNAME>@BABY``` For example, ```HUSK@BABY```
+* BABY
+* ADULT
+* TAMED
+* UNTAMED
+* These 4 mobs utilize the same data. Please note that just like the regular Horse, these mobs require `!!` in place of `!` as well. To specify a tamed, adult Skeleton Horse, use `SKELETON_HORSE@!!TAMED!!ADULT`
+
+</p></details>
+
 </p></details>
 
 ***
