@@ -111,7 +111,8 @@ Some creatures also support data values. All creatures that support data values 
    * A dying Enderman can be forced to drop the block it's carrying by adding the parameter `drop: CONTENTS`</p></details>
 <details><summary>Husk, Zombie, and Zombie Villager</summary><p>
 
-* BABY</p></details>
+* BABY
+* ADULT</p></details>
 <details>
 <summary>Horse </summary><p>
 
@@ -177,6 +178,7 @@ Some creatures also support data values. All creatures that support data values 
 <details><summary>Zombie Pigman</summary><p>
 
 * BABY
+* ADULT
 * A zombie pigman's data value is an integer which determines how long it will remain angry (0 makes it neutral).</p></details>
 <details><summary>Mule, Donkey, Skeleton Horse, and Zombie Horse</summary><p>
 
