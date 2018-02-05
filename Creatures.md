@@ -134,7 +134,7 @@ Some creatures also support data values. All creatures that support data values 
       * TAMED
       * UNTAMED
    * The format for a horse is ```HORSE@!!<color>!!<style>!!<data>``` For example: ```HORSE@!!COLOR_WHITE!!STYLE_BLACK_DOTS!!ADULT!!TAMED``` Selects any Horse which is white with black spots. Do note that you **MUST**
- use `!!` in place of `!` Also please realize that because there is a `WHITE` style, and a `WHITE` color, you must specify what you are mandating. If you want to specify a color use `!!COLOR_<color>` and if you want to specify a style use `!!STYLE_<style>` </p></details>
+ use `!!` in place of `!` Also please realize that if you want to specify a color you must use `!!COLOR_<color>` and if you want to specify a style you must use `!!STYLE_<style>` This is because there is both a `WHITE` color, and a `WHITE` style. </p></details>
 <details><summary>Pig</summary><p>
 
 * UNSADDLED (default)
