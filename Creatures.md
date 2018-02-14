@@ -234,6 +234,6 @@ Note that you can specify something to occur only to a mob with a specific name,
 <details><summary><b>Multiple Parameters</b></summary>
 <p>
 
-To specify multiple parameters on the same creature, you have to separate each type of parameter with a single exclamation mark, `!` To specify both data and names, the format is: `<MobName>@<Data1>!<Data2>!<Etc><Name>` If you have any issues with this, it may be due to the following reason. The plugin will sometimes incorrectly interpret the separator ( `!` vs `!!` ) for some mobs. For example, one mob may require `!!` to work, whereas another requires just `!` This bug **cannot** be patched. If you are having any issues with detecting the mob, please try swapping the separator. If you are using `!` attempt `!!` and vice versa.
+To specify multiple parameters on the same creature, you have to separate each type of parameter with a single exclamation mark, `!` To specify both data and names, the format is: `<MobName>@!<Data1>!<Data2>!<Etc><Name>` If you have any issues with this, it may be due to the following reason. The plugin will sometimes incorrectly interpret the separator ( `!` vs `!!` ) for some mobs. For example, one mob may require `!!` to work, whereas another requires just `!` This bug **cannot** be patched. If you are having any issues with detecting the mob, please try swapping the separator. If you are using `!` attempt `!!` and vice versa.
 
 </p></details>
