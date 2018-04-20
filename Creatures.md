@@ -213,7 +213,7 @@ MOBNAME@eq:{slot}:{material}@{data}\!{enchantment}#{ench level}<{dropchance}!!{n
 You need "!!" rather than "!" as the main separator, and "\!" as the separator before any enchantments. This is because there is no easier way to parse the configuration. Here's an example that equips a skeleton with a diamond helmet (with Thorns 5) and a diamond sword (with sharpness 3):
 ```
   SAND:
-    - drop: SKELETON@eq:head:DIAMOND_HELMET@\!THORNS#5<50!!eq:hands:DIAMOND_SWORD@\!DAMAGE_ALL#3<50
+    - drop: SKELETON@eq:head:DIAMOND_HELMET@\!THORNS#5<50!!eq:mainhand:DIAMOND_SWORD@\!DAMAGE_ALL#3<50
 ```
 </p></details>
 
