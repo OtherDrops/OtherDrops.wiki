@@ -205,7 +205,7 @@ The format for specifying equipment on mobs follows below. Note that equipped mo
 ```
 MOBNAME@eq:{slot}:{material}@{data}\!{enchantment}#{ench level}<{dropchance}!!{next slot...}
 ```
-* Slot refers to position. You can specify "head", "body", "hands", "legs", or "feet". 
+* Slot refers to position. You can specify "head", "body", "mainhand", "offhand", "legs", or "feet". 
 * Material refers to the item name. 
 * Data refers to the item's damage value. 
 * The rest should be self-explanatory.
