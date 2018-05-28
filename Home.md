@@ -1,4 +1,102 @@
-Welcome to the OtherDrops wiki! The pages here have been copied and modified over from BukkitDev to make the plugin easier to use and understand.
+Welcome to the OtherDrops wiki! The pages here have been copied and modified over from BukkitDev to make the plugin easier to use and understand. OtherDrops is a plugin for the Minecraft Spigot API that lets you change what mobs and blocks drop when they die or are broken. It is very flexible, but out of the box does nothing. Please read the rest of this page to understand how to configure OtherBlocks to do what you want.
+
+For the latest download, see the Spigot resource: <https://www.spigotmc.org/resources/otherdrops-updated.51793/>
+
+Config Examples and Ideas (Coming soon) Ideas and Ways to achieve specific functionality 
+
+Material and Creature Values|Material-and-Creature-Values (Coming soon) - block, item, creature and tool values)
+
+Color and Data Values|Color-and-Data-Values (Coming soon) - A list of valid color or data values)
+
+
+# Installing and Configuring
+
+1. Stop the server.
+2. If you have already installed it before, save a copy of your current OtherDrops folder, and delete the old otherdrops-config.yml file in the original.
+3. Delete the old jar (if applicable) and copy this jar in place of it.
+4. Restart the server and the new configuration file should be generated. You can view the entire config as a whole here.
+5. Modify the config to your liking, and run /odr to update the config.
+6. Report bugs to GitHub.
+ 
+Out of the box, OtherBlocks does nothing. To make it do what you want, edit the file **plugins/OtherDrops/otherdrops-drops.yml**. Example files are supplied and can be enabled simply by un-commenting them (removing the ```#```).  Additional custom configuration can be included at the bottom of the global file or you can add your own files.  Drop parameters are details further down this page.
+
+```
+include-files: 
+##########
+# The plugin will scan through and load these files after loading the main config below.
+# Note: drops from included files will are inclusive and will all be added to the drop list.
+##########
+#  - includes/od-fix_undroppables.yml    # fix glass, bookshelf, boat and stairs drops
+#  - includes/od-goldtools-basic.yml     # allow gold tools chance to get ice, glowstone and grass
+#  - includes/od-goldtools-smelt.yml     # gold-pickaxe smelts ores to ingots, sand to glass, etc
+#  - includes/od-ore_extrtrigger.yml      # allow ores to be "extracted" - leaving behind the stone
+#  - includes/od-leaf_overhaul.yml       # overhaul leaf drops (apples, cocoa beans, leaves, sticks & a very small chance of golden apple)
+#  - includes/od-playerdeath_zombie.yml  # players drop zombies on death
+#  - includes/od-undead_chaos.yml        # the undead shall rise again! Includes players dropping zombies/skeletons
+#  - includes/od-random_examples.yml     # For crazy testing only :) Read through examples before activating.
+#  - includes/od-dyewool.yml             # Dye wool after placing!
+#  - includes/od-stop_mob_farms.yml      # Stop mob farming!
+
+## Other users overhauls
+#  - includes/overhaul-catballs.yml     # great example/playable config from Catballs (disable "ob" configs before using this one, otherwise you might have too many drops)
+#  - includes/overhaul-zarius.yml       # Zar's messy config (I run this with no other includes, at the moment)
+    
+## Add your files here (alternatively just add your custom drops to the bottom of this file)
+#  - my_custom_file1.yml
+```
+
+# Customised configs
+Here is an example that goes through it step-by-step:
+
+```yaml
+otherdrops:
+    SAND:
+        - tool: GOLD_SPADE
+          drop: GLASS
+        - tool: DIAMOND_SPADE
+          drop: GLOWSTONE
+          chance: 50
+    COAL_ORE:
+        - tool: [GOLD_PICKAXE, DIAMOND_PICKAXE]
+          drop: NETHERRACK
+          quantity: 2-4
+    LEAVES@BIRCH:
+        - tool: ALL
+          drop: APPLE
+          chance: 5
+    CREATURE_CREEPER:
+        - tool: DIAMOND_SWORD
+          drop: DIAMOND
+          world: creeperworld
+    SPECIAL_LEAFDECAY:
+        - drop: APPLE
+          chance: 10
+```
+- "**otherdrops:**" starts the main block of substitutions. Note that from this point on, every line is indented by **at least four spaces, _not tabs_**
+
+
+  - The first is for when you break a _sand_ block:
+    - If you break it with a _gold spade_, you always get _glass_
+    - If you break it with a _diamond shovel_, you get _glowstone_ 50% of the time, otherwise sand.
+    - The rest of the time, it always drops sand.
+
+  - The second shows the list syntax and how to have a randomized drop quantity. If you break _coal ore_ with either a _diamond_ or _gold pickaxe_, you get between two and four _netherrack_ blocks.
+
+  - The third shows the "all" keyword, and how to select the original block data type. Birch tree leaves drop apples 5% of the time, regardless of tool. Leaves from other trees do not change their behaviour.
+
+  - The fourth shows a mob drop and the multiworld option. If you kill a creeper, with a diamond sword, in the world called "_creeperworld_", it drops a diamond.
+
+  - The final shows the special "leaf decay" event. Leaves decaying drop an apple 10% of the time - less than if you break by hand, in this example.
+
+# All config parameters
+Here is a summarised list of parameters: 
+
+Conditions: tool, toolexcept, quantity, chance, worlds, weather, biomes, time, height, permissions, permissiongroups, exclusive, attackrange, regions.
+
+Actions: drop, color, event, message, damagetool, damageattacker, delay, runcommands.
+
+
+For full usage details see: Configuration Parameters (Coming soon)
 
 # Core Features
 * Drop anything!*
