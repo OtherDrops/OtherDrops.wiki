@@ -226,7 +226,9 @@ To specify the max health of a creature, simply use a number (as if it were a da
 <details><summary><b>Mob Names</b>
 </summary><p>
 
-You can specify drops to happen for only custom named mobs with the `~` symbol. Use Zombie@~Custom Name (color codes are supported!). If you want it to apply only to nameless, regular zombies, you must use `ZOMBIE@~:` This is because the `<name>` parameter is blank; essentially meaning a nameless zombie. This will make it so that named zombies will NOT perform the drop, but any unnamed zombies will. Do note that all data must be specified BEFORE the name. These guidelines apply for all creatures.</p></details>
+You can specify drops to happen for only custom named mobs with the `~` symbol. Use Zombie@~Custom Name (color codes are supported!). If you want to include an `&` inside the mob's name, you MUST use `&&`. The plugin automatically replaces all occurrences of `_` with a space (` `). To specify an underscore inside the name, use `&_`. Lastly, to include very literally the text `&_` inside the name, use `&&_`. 
+
+If you want the drop to apply only to nameless, regular zombies, you must use `ZOMBIE@~:` This is because the `<name>` parameter is blank; essentially meaning a nameless zombie. This will make it so that named zombies will NOT perform the drop, but any unnamed zombies will. Do note that all data must be specified BEFORE the name. These guidelines apply for all creatures.</p></details>
 
 ***
 <details><summary><b>Multiple Parameters</b></summary>
