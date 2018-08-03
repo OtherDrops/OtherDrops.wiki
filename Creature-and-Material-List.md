@@ -1,6 +1,6 @@
 The values which you can specify for your `BLOCK:`, `tool:` and `drop:` fields are given below, and sorted into categories.
 
-Note that these values are a superset of those values given in the Material Enum built into [Spigot Material List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). New values will automatically work.
+Note that these values are a superset of those values given in the Material Enum built into [Spigot Material List (1.13 ONLY)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). New values will automatically work.
 
 ### OtherBlocks custom values
 <table width="100%">
