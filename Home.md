@@ -2,9 +2,9 @@ Welcome to the OtherDrops wiki! The pages here have been copied and modified ove
 
 For the latest download, see the Spigot resource: <https://www.spigotmc.org/resources/otherdrops-updated.51793/>
 
-Config Examples and Ideas (Coming soon) Ideas and Ways to achieve specific functionality 
+Config Examples and Ideas (Coming soon) - Ideas and Ways to achieve specific functionality 
 
-[[Material and Creature Values|Creature and Material List]] - block, item, creature and tool values
+[[Material and Creature Values|Creature and Material List]] - Block, item, creature and tool values
 
 [[Color and Data Values|Data Values]] - A list of valid color or data values
 
