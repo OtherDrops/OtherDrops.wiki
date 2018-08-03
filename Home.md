@@ -6,7 +6,7 @@ Config Examples and Ideas (Coming soon) Ideas and Ways to achieve specific funct
 
 [[Material and Creature Values|Creature and Material List]] - block, item, creature and tool values
 
-Color and Data Values|Color-and-Data-Values (Coming soon) - A list of valid color or data values
+[[Color and Data Values|Data Values]] - A list of valid color or data values
 
 
 # Installing and Configuring
