@@ -138,10 +138,29 @@ Some creatures also support data values. All creatures that support data values 
       * TAMED
       * UNTAMED
    * The format for a horse is ```HORSE@!<color>!<style>!<data>``` For example: ```HORSE@!COLOR_WHITE!STYLE_BLACK_DOTS!ADULT!TAMED``` Selects any tamed, adult Horse which is white with black dots. Please realize that if you want to specify a color you must use `!COLOR_<color>` and if you want to specify a style you must use `!STYLE_<style>` This is because there is both a `WHITE` color, and a `WHITE` style.</p></details>
+
 <details><summary>Pig</summary><p>
 
 * UNSADDLED (default)
-* SADDLED </p></details>
+* SADDLED 
+* ADULT
+* BABY </p></details>
+
+<details><summary>Rabbit</summary><p>
+
+   1. Types:
+      * TYPE_BLACK
+      * TYPE_BLACK_AND_WHITE
+      * TYPE_BROWN
+      * TYPE_GOLD
+      * TYPE_SALT_AND_PEPPER
+      * TYPE_THE_KILLER_BUNNY
+      * TYPE_WHITE
+   2. Data:
+      * ADULT
+      * BABY
+ </p></details>
+
 <details><summary>Sheep</summary><p>
 
 * UNSHEARED
@@ -158,9 +177,6 @@ Some creatures also support data values. All creatures that support data values 
 * LARGE (size: 4)
 * HUGE (size: 8; does not spawn naturally)
 * An integer (1-32) can also be specified instead.</p></details>
-<details><summary>Skeleton</summary><p>
-
-* WITHER</p></details>
 
 <details><summary>Wolf</summary><p>
 
