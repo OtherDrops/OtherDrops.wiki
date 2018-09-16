@@ -14,6 +14,8 @@ Config Examples and Ideas (Coming soon) - Ideas and Ways to achieve specific fun
 1. Stop the server.
 2. If you have already installed it before, save a copy of your current OtherDrops folder, and delete the old otherdrops-config.yml file in the original.
 3. Delete the old jar (if applicable) and copy this jar in place of it.
+    * If you are using 1.13, use OtherDrops1.13-3.2.6.jar
+    * If you are using a version below 1.13 (1.11-1.12), use OtherDropsLegacy-3.2.6.jar
 4. Restart the server and the new configuration file should be generated. You can view the entire config as a whole here.
 5. Modify the config to your liking, and run /odr to update the config.
 6. Report bugs to GitHub.
@@ -152,6 +154,6 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
 * Make mob spawning, drops, and events biome specific!
 # Problems?
 If you have a problem please create a ticket (on [GitHub](https://github.com/CoolLord22/OtherDrops3.1/issues)) and include the error (if there was one). 
-Feel free to add me on Discord (CoolLord22#7306) I'm super active there and tend to respond better through it.
+To receive support, report bugs, get information on updates, test out beta updates, and so much more, join our [Discord](https://discord.gg/eHBxk5q). To receive Beta Releases #beta-updates channel!
 ***
 _*from Bukkit - if it doesn't, let me know_
