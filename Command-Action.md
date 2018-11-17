@@ -1,5 +1,4 @@
-The `command:` action allows you to perform a command - all variables as per "message" are accepted (eg. %p, %v, etc). Enclose commands with quotation marks. To run multiple commands, use brackets and commas. Alias is `commands:`. 
-Use the following command prefixes:
+The `command:` action allows you to perform a command - all [Message Variables](Message Prefix). Enclose commands with quotation marks. To run multiple commands, use brackets and commas. You can use the following command prefixes:
 
 | Prefix | Run as... | Send resulting messages to... |
 |--------|-----------|-------------------------------|
