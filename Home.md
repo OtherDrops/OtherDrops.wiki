@@ -1,4 +1,5 @@
-Welcome to the OtherDrops wiki! The pages here have been copied and modified over from BukkitDev to make the plugin easier to use and understand. OtherDrops is a plugin for the Minecraft Spigot API that lets you change what mobs and blocks drop when they die or are broken. It is very flexible, but out of the box does nothing. Please read the rest of this page to understand how to configure OtherBlocks to do what you want.
+# ![OtherDrops](https://i.imgur.com/Ep0hdRz.png)
+Welcome to the OtherDrops wiki! OtherDrops is a plugin for the Minecraft Spigot API that lets you change what mobs and blocks drop when they die or are broken. It is very flexible, but out of the box does nothing. Please read the rest of this page to understand how to configure OtherBlocks to do what you want.
 
 For the latest download, see the Spigot resource: <https://www.spigotmc.org/resources/otherdrops-updated.51793/>
 
@@ -100,7 +101,8 @@ Actions: drop, color, event, message, damagetool, damageattacker, delay, runcomm
 
 For full usage details see: Configuration Parameters (Coming soon)
 
-# Core Features
+# ![Core Features](https://i.imgur.com/ACRducI.png)
+
 * Drop anything!*
 * Use triggers such as block break, combat, fishing & more
 * Conditions to fine-tune your drops such as tool, world, regions, weather, permissions & more
@@ -129,13 +131,13 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
   * Support for all major economy plugins (see Vault project page)
   * Players can gain, lose or steal money based on fixed amount or percentage
   * Compatible with "MoneyDrop" to drop physical money items.
-# Conditions
+# ![Conditions](https://i.imgur.com/N1uRWTz.png)
 * Multi-world support - create separate files to handle each world
 * Add super rare drops with chance values down to 0.000000001%
 * Specify tools required (or a list of tools eg. [any sword, -diamond sword])
 * Lorename, Heroes (class & level) conditions
 * Cooldowns
-# Actions
+# ![Actions](https://i.imgur.com/iNVU6TE.png)
 * Apply actions alongside the drop (or even without a drop)
 * Damage tools and/or consume items (eg. use dyes to color wool)
 * Damage or heal the victim, player or even the whole world
@@ -143,7 +145,7 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
 * Display custom messages (or a list of messages with one selected at random)
 * Create explosions, lightning, visual effects (including particles), sound effects
 * Run commands
-# Ideas
+# ![Ideas](https://i.imgur.com/jrgCIDE.png)
 * Give leaves various chances of dropping apples, sticks, cocoa beans, saplings, etc on break and/or leaf decay.
 * Make glass, stairs, and boats reclaimable (can be tool-specific if you wish).
 * Allow gold and iron to be mined directly into ingots with a golden pickaxe.
@@ -152,8 +154,8 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
 * Unleash the zombie apocalypse by setting zombies to drop zombies when they die! (This can be world-specific.)
 * Make mobs that don't normally spawn naturally spawn.
 * Make mob spawning, drops, and events biome specific!
-# Problems?
+# ![Contact Me](https://i.imgur.com/p3KBhhv.png)
 If you have a problem please create a ticket (on [GitHub](https://github.com/CoolLord22/OtherDrops3.1/issues)) and include the error (if there was one). 
-To receive support, report bugs, get information on updates, test out beta updates, and so much more, join our [Discord](https://discord.gg/eHBxk5q). To receive Beta Releases #beta-updates channel!
+To receive support, report bugs, get information on updates, test out beta updates, and so much more, join our [Discord](https://discord.gg/eHBxk5q).
 ***
 _*from Bukkit - if it doesn't, let me know_
