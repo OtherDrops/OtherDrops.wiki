@@ -14,6 +14,7 @@ To reduce the overall length of this Wiki page, it has been sectioned off into s
 <p>
 
 This list provides all of the possible creatures you can use.
+# 
 * BAT
 * BLAZE
 * CAVE_SPIDER
