@@ -219,7 +219,7 @@ You can also specify equipment on mobs, as long as they're able to equip them. M
 
 The format for specifying equipment on mobs follows below. Note that equipped mobs can both be specified as an object and as a drop.
 ```
-MOBNAME@eq:{slot}:{material}@{data}\!{enchantment}#{ench level}<{dropchance}!!{next slot...}
+MOBNAME@eq:{slot}:{material}@{data}\!{enchantment}#{ench level}%{dropchance}!!{next slot...}
 ```
 * Slot refers to position. You can specify "head", "body", "mainhand", "offhand", "legs", or "feet". 
 * Material refers to the item name. 
@@ -229,7 +229,7 @@ MOBNAME@eq:{slot}:{material}@{data}\!{enchantment}#{ench level}<{dropchance}!!{n
 You need "!!" rather than "!" as the main separator, and "\!" as the separator before any enchantments. This is because there is no easier way to parse the configuration. Here's an example that equips a skeleton with a diamond helmet (with Thorns 5) and a diamond sword (with sharpness 3):
 ```
   SAND:
-    - drop: SKELETON@eq:head:DIAMOND_HELMET@\!THORNS#5<50!!eq:mainhand:DIAMOND_SWORD@\!DAMAGE_ALL#3<50
+    - drop: SKELETON@eq:head:DIAMOND_HELMET@\!THORNS#5%50!!eq:mainhand:DIAMOND_SWORD@\!DAMAGE_ALL#3%50
 ```
 </p></details>
 
