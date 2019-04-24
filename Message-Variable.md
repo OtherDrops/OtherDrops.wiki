@@ -23,4 +23,5 @@ attacker | Show a message to the player who triggered the action
 victim | Show a message to the player killed (or interacted with)
 world | Send a message to all players in the world in which the event occurred
 server | Send a message to all players on the server
-radius | Sends a message to all players within the radius defined in the config
+radius | Sends a message to all players within the action_radius defined in the config
+radius@`#` | Sends a message to all players within the `#` block radius
