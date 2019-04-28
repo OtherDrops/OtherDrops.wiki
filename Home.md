@@ -1,5 +1,5 @@
 # ![OtherDrops](https://i.imgur.com/Ep0hdRz.png)
-Welcome to the OtherDrops wiki! OtherDrops is a plugin for the Minecraft Spigot API that lets you change what mobs and blocks drop when they die or are broken. It is very flexible, but out of the box does nothing. Please read the rest of this page to understand how to configure OtherBlocks to do what you want.
+Welcome to the OtherDrops wiki! OtherDrops is a plugin for the Minecraft Spigot API that lets you change what mobs and blocks drop when they die or are broken. It is very flexible, but out of the box does nothing. Please read the rest of this page to understand how to configure OtherDrops to do what you want.
 
 For the latest download, see the Spigot resource: <https://www.spigotmc.org/resources/otherdrops-updated.51793/>
 
@@ -21,7 +21,7 @@ Config Examples and Ideas (Coming soon) - Ideas and Ways to achieve specific fun
 5. Modify the config to your liking, and run /odr to update the config.
 6. Report bugs to GitHub.
  
-Out of the box, OtherBlocks does nothing. To make it do what you want, edit the file **plugins/OtherDrops/otherdrops-drops.yml**. Example files are supplied and can be enabled simply by un-commenting them (removing the ```#```).  Additional custom configuration can be included at the bottom of the global file or you can add your own files.  Drop parameters are details further down this page.
+Out of the box, OtherDrops does nothing. To make it do what you want, edit the file **plugins/OtherDrops/otherdrops-drops.yml**. Example files are supplied and can be enabled simply by un-commenting them (removing the ```#```).  Additional custom configuration can be included at the bottom of the global file or you can add your own files.  Drop parameters are details further down this page.
 
 ```
 include-files: 
