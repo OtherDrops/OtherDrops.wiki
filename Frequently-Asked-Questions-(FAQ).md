@@ -3,7 +3,7 @@ OtherDrops is an extremely complicated plugin to learn and adapt to. We hope thi
 
 Q: How do I install beta builds of OtherDrops?
 ---
-A: In order to install Beta-Releases of our plugin, you must join our [Plugin Support Discord Server](discord.gg/eHBxk5q "The best place to receive support for OtherDrops"). Upon joining the server, you will be greeted with our Terms and Conditions. In the #plugin-selection channel you'll find the Plugin Notification Selection Menu<sup>[[1]](Footnote1 "Footnote 1")</sup>. React to the message with the B and head over to the [#beta-updates](https://discordapp.com/channels/418432278113550337/442705812234698752 "Beta Releases") channel. The latest beta releases will have a sticker that says NEW. For 1.12 and below, use Legacy. For all versions greater, use 1.13.
+A: In order to install Beta-Releases of our plugin, you must join our [Plugin Support Discord Server](discord.gg/eHBxk5q "The best place to receive support for OtherDrops"). Upon joining the server, read and accept our Terms and Conditions. Once you have done so, find the find the Plugin Notification Selection Menu<sup>[[1]](#Footnote1 "Footnote 1")</sup> in the [#plugin-selection](https://discordapp.com/channels/418432278113550337/604078032671473715 "Plugin Selection") channel. React to the message with the B and head over to the [#beta-updates](https://discordapp.com/channels/418432278113550337/442705812234698752 "Beta Releases") channel. The latest beta releases will have a sticker that says NEW. For 1.12 and below, use Legacy. For all versions greater, use 1.13.
 ***
 Q: Question 2
 ---
