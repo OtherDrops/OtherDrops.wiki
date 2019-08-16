@@ -7,14 +7,12 @@ A: In order to install Beta-Releases of our plugin, you must join our [Plugin Su
 ***
 Q: Does OtherDrops support items with custom names and lores?
 ---
-A: In short, yes! OtherDrops allows you to drop items with custom lores, and even specify them as tools! In order to do so, follow the following format: `ITEM_ID@!~CustomName;lore line 1;line 2;line 3` where 
-    
-   - `ITEM_ID` is the item you're specifying
-
-  - `CustomName` is the name of the items 
-
+A: In short, yes! OtherDrops allows you to drop items with custom lores, and even specify them as tools! In order to do so, follow the following format: `ITEM_ID@!~CustomName;lore line 1;line 2;line 3` where  
+  - `ITEM_ID` is the item you're specifying
+  - `CustomName` is the name of the item
   - `lore line 1`, `line 2`, and `line 3` are the lines of lore.
 ***
 <a name="Footnote1"><sup>1</sup></a> Notification Selection Menu
 
 ![Plugin Selection Menu](https://i.imgur.com/aFalLWw.jpg)
+<a name="Footnote2"><sup>2</sup></a> Make sure that you specify the custom names and lores AFTER all other data has been specified.
