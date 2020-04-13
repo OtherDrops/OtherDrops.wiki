@@ -155,7 +155,7 @@ blocks, items, mobs, enchantments, potion effects, biomes, spawn reasons, tree, 
 * Make mobs that don't normally spawn naturally spawn.
 * Make mob spawning, drops, and events biome specific!
 # ![Contact Me](https://i.imgur.com/p3KBhhv.png)
-If you have a problem please create a ticket (on [GitHub](https://github.com/CoolLord22/OtherDrops3.1/issues)) and include the error (if there was one). 
+If you have a problem please create a ticket (on [GitHub](https://github.com/CoolLord22/OtherDrops/issues/new/choose)) and include the error (if there was one). 
 To receive support, report bugs, get information on updates, test out beta updates, and so much more, join our [Discord](https://discord.gg/eHBxk5q).
 ***
 _*from Bukkit - if it doesn't, let me know_
