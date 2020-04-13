@@ -1,1 +1,1 @@
-[Home Page](https://github.com/CoolLord22/OtherDrops/wiki)
+* [Home Page](https://github.com/CoolLord22/OtherDrops/wiki)
