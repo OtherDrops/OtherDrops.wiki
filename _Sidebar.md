@@ -4,6 +4,9 @@
    * [**Basic Examples**](https://github.com/CoolLord22/OtherDrops/wiki/Basic-Examples)
    * [**Money/XP Examples**](https://github.com/CoolLord22/OtherDrops/wiki/Customising-Money-XP-Drops)
    * [**Mob/Block Examples**](https://github.com/CoolLord22/OtherDrops/wiki/Customizing-Mob-Block-Drops)
+* **Variables and Actions**
+   * [**Message Variables**](https://github.com/CoolLord22/OtherDrops/wiki/Message-Variable)
+   * [**Command Action**](https://github.com/CoolLord22/OtherDrops/wiki/Command-Action)
 * **Misc Pages**
    * [**Reviewing OD**](https://github.com/CoolLord22/OtherDrops/wiki/Reviewing-OtherDrops-on-Spigot)
    * [**Image Gallery**](https://github.com/CoolLord22/OtherDrops/wiki/Image-Gallery)
