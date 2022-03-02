@@ -26,6 +26,7 @@ This list provides all of the possible creatures you can use.
 * ENDERMAN
 * ENDERMITE
 * ENDER_DRAGON
+* ENTITY_ENDER_CRYSTAL
 * EVOKER
 * EVOKER_FANGS
 * EXPERIENCE_ORB
