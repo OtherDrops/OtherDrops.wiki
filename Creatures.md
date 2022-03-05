@@ -18,7 +18,7 @@ This list provides all of the possible creatures you can use.
 * BAT
 * BLAZE
 * CAVE_SPIDER
-* CHICKEN
+* CHICKEN (ENTITY_CHICKEN for 1.13+)
 * COW
 * CREEPER
 * DONKEY
