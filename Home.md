@@ -15,7 +15,7 @@ Config Examples and Ideas (Coming soon) - Ideas and Ways to achieve specific fun
 1. Stop the server.
 2. If you have already installed it before, save a copy of your current OtherDrops folder, and delete the old otherdrops-config.yml file in the original.
 3. Delete the old jar (if applicable) and copy this jar in place of it.
-    * If you are using 1.13, use OtherDrops1.13-3.2.6.jar
+    * If you are using 1.13, use OtherDrops1.13-3.2.7.jar
     * If you are using a version below 1.13 (1.11-1.12), use OtherDropsLegacy-3.2.6.jar
 4. Restart the server and the new configuration file should be generated. You can view the entire config as a whole here.
 5. Modify the config to your liking, and run /odr to update the config.
