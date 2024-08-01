@@ -3,7 +3,7 @@ OtherDrops is an extremely complicated plugin to learn and adapt to. We hope thi
 
 Q: How do I install beta builds of OtherDrops?
 ---
-A: In order to install Beta-Releases of our plugin, you must join our [Plugin Support Discord Server](discord.gg/eHBxk5q "The best place to receive support for OtherDrops"). Upon joining the server, read and accept our Terms and Conditions. Once you have done so, find the find the Plugin Notification Selection Menu<sup>[[1]](#fn1 "Footnote 1")</sup> in the [#plugin-selection](https://discordapp.com/channels/418432278113550337/604078032671473715 "Plugin Selection") channel. React to the message with the B and head over to the [#beta-updates](https://discordapp.com/channels/418432278113550337/442705812234698752 "Beta Releases") channel. The latest beta releases will have a sticker that says NEW. For 1.12 and below, use Legacy. For all versions greater, use 1.13.
+A: In order to install Beta-Releases of our plugin, you must join our [Plugin Support Discord Server](discord.gg/eHBxk5q "The best place to receive support for OtherDrops"). Upon joining the server, read and accept our Terms and Conditions. Once you have done so, find the find the Release Notifications and Beta Access<sup>[[1]](#fn1 "Footnote 1")</sup> in the [#plugin-selection](https://discordapp.com/channels/418432278113550337/604078032671473715 "Plugin Selection") channel. Ensure you have pressed Beta Builds to gain accesss to the [#beta-updates](https://discordapp.com/channels/418432278113550337/442705812234698752 "Beta Releases") channel. For 1.12 and below, use the Legacy jar. For all versions greater, use the jar in the most recent message of the channel.
 
 Q: Does OtherDrops support items with custom names and lores?
 ---
@@ -27,8 +27,8 @@ A: You can specify as many enchantments as you want on your items. Use the forma
 
 When specifying data, use the `!` character to split up new portions of your data (e.g. between different enchantments). The `#` is a separator for the enchantment and level (`ENCHANTMENT#LEVEL`). As noted on footnote 2, the custom name data comes at the end, once all other item data has been specified.
 ***
-<a name="fn1"><sup>1</sup></a> Notification Selection Menu
+<a name="fn1"><sup>1</sup></a> Release Notifications and Beta Access
 
-![Plugin Selection Menu](https://i.imgur.com/aFalLWw.jpg)
+![Plugin Selection Menu](https://i.imgur.com/wIwt6VF.png)
 
 <a name="fn2"><sup>2</sup></a> Make sure that you specify the custom name/lore AFTER all other data has been specified.
